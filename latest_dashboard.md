@@ -1,10 +1,10 @@
-# P-ROSTER-1 prospective scoreboard — 20261202T002907Z
+# P-ROSTER-1 prospective scoreboard — 20261202T220819Z
 
 Locked protocol: `research/hypotheses/WAVE7.md` §7. Base = `pure-0.5.0` (frozen), P-ROSTER-1 = `pure-0.5.0+roster`, incumbent `pure-0.2.0` shown for reference. error = actual − projected home margin; paired Δ = |e_roster| − |e_base| (negative = P-ROSTER-1 better). Only games whose whole evidence chain passed the pre-tip gate are counted.
 
 ## Sample size first: **game 1 N = 215**
 
-Pre-tip gate: VALID 1302 · INVALID 1 · UNSCORABLE 0 · PENDING 44 (INVALID / UNSCORABLE games are never scored and never reconstructed; see `integrity_gate.csv`).
+Pre-tip gate: VALID 1354 · INVALID 1 · UNSCORABLE 0 · PENDING 22 (INVALID / UNSCORABLE games are never scored and never reconstructed; see `integrity_gate.csv`).
 
 Intervals need N ≥ 20 games on ≥ 10 distinct days; until then they are suppressed. **No table here decides anything during 2026–27.**
 
@@ -41,12 +41,12 @@ Intervals need N ≥ 20 games on ≥ 10 distinct days; until then they are suppr
 
 | snapshot | teams | top-5 | top-8 | starters | minutes MAE | precision | recall | false-inclusion rate | omission |
 |---|---|---|---|---|---|---|---|---|---|
-| T-24h | 364 | 0.60 | 0.70 | 0.62 | 8.03 | 0.76 | 0.69 | 0.11 | 0.01 |
-| T-6h | 364 | 0.60 | 0.70 | 0.62 | 8.03 | 0.76 | 0.69 | 0.11 | 0.01 |
-| T-72h | 364 | 0.60 | 0.70 | 0.62 | 8.02 | 0.76 | 0.70 | 0.11 | 0.01 |
-| T-7d | 364 | 0.60 | 0.70 | 0.62 | 8.02 | 0.76 | 0.69 | 0.11 | 0.01 |
-| latest | 364 | 0.60 | 0.70 | 0.62 | 8.03 | 0.76 | 0.69 | 0.11 | 0.01 |
-| BASE | 364 | – | – | – | – | – | – | 1.00 | 0.70 |
+| T-24h | 365 | 0.60 | 0.70 | 0.62 | 8.03 | 0.76 | 0.69 | 0.11 | 0.01 |
+| T-6h | 365 | 0.60 | 0.70 | 0.62 | 8.04 | 0.76 | 0.69 | 0.11 | 0.01 |
+| T-72h | 365 | 0.60 | 0.70 | 0.62 | 8.03 | 0.76 | 0.69 | 0.11 | 0.01 |
+| T-7d | 365 | 0.60 | 0.70 | 0.61 | 8.02 | 0.76 | 0.69 | 0.11 | 0.01 |
+| latest | 365 | 0.60 | 0.70 | 0.62 | 8.04 | 0.76 | 0.69 | 0.11 | 0.01 |
+| BASE | 365 | – | – | – | – | – | – | 0.99 | 0.70 |
 
 ## Diagnostic: team game number (not pooled)
 
@@ -85,26 +85,26 @@ Intervals need N ≥ 20 games on ≥ 10 distinct days; until then they are suppr
 
 | rotation @ snapshot | teams | false players | false minutes | omitted share |
 |---|---|---|---|---|
-| BASE@- | 364 | 9.47 | 146.3 | 0.70 |
-| ROSTER@T-24h | 364 | 0.13 | 0.7 | 0.01 |
-| ROSTER@T-6h | 364 | 0.13 | 0.7 | 0.01 |
-| ROSTER@T-72h | 364 | 0.13 | 0.8 | 0.01 |
-| ROSTER@T-7d | 364 | 0.13 | 0.7 | 0.01 |
-| ROSTER@latest | 364 | 0.13 | 0.7 | 0.01 |
+| BASE@- | 365 | 9.44 | 145.9 | 0.70 |
+| ROSTER@T-24h | 365 | 0.13 | 0.7 | 0.01 |
+| ROSTER@T-6h | 365 | 0.13 | 0.7 | 0.01 |
+| ROSTER@T-72h | 365 | 0.13 | 0.8 | 0.01 |
+| ROSTER@T-7d | 365 | 0.13 | 0.7 | 0.01 |
+| ROSTER@latest | 365 | 0.13 | 0.7 | 0.01 |
 
 Pre-tip ESTIMATE (separate): BASE 146.2 false minutes / 9.5 players per team over 367 teams.
 
 ## Snapshot integrity
 
-* games_scored: 1302
-* truth_snapshot_before_as_of: 1302
-* base_and_roster_same_run: 1302
-* margin_base_consistent: 1302
-* roster_records_with_code_sha: 1302
-* truth_evidence_complete: 1302
-* base_committed_before_tip: 1302
+* games_scored: 1354
+* truth_snapshot_before_as_of: 1354
+* base_and_roster_same_run: 1354
+* margin_base_consistent: 1354
+* roster_records_with_code_sha: 1354
+* truth_evidence_complete: 1354
+* base_committed_before_tip: 1354
 * base_commit_unknown: 0
-* roster_committed_before_tip: 1302
+* roster_committed_before_tip: 1354
 * roster_commit_unknown: 0
-* truth_committed_before_tip: 1302
+* truth_committed_before_tip: 1354
 * truth_commit_unknown: 0
