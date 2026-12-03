@@ -1,10 +1,10 @@
-# P-ROSTER-1 prospective scoreboard — 20261202T220819Z
+# P-ROSTER-1 prospective scoreboard — 20261203T151640Z
 
 Locked protocol: `research/hypotheses/WAVE7.md` §7. Base = `pure-0.5.0` (frozen), P-ROSTER-1 = `pure-0.5.0+roster`, incumbent `pure-0.2.0` shown for reference. error = actual − projected home margin; paired Δ = |e_roster| − |e_base| (negative = P-ROSTER-1 better). Only games whose whole evidence chain passed the pre-tip gate are counted.
 
 ## Sample size first: **game 1 N = 215**
 
-Pre-tip gate: VALID 1354 · INVALID 1 · UNSCORABLE 0 · PENDING 22 (INVALID / UNSCORABLE games are never scored and never reconstructed; see `integrity_gate.csv`).
+Pre-tip gate: VALID 1354 · INVALID 1 · UNSCORABLE 0 · PENDING 83 (INVALID / UNSCORABLE games are never scored and never reconstructed; see `integrity_gate.csv`).
 
 Intervals need N ≥ 20 games on ≥ 10 distinct days; until then they are suppressed. **No table here decides anything during 2026–27.**
 
