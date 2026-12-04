@@ -1,5 +1,320 @@
 [
  {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401921879
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401921066
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401917556
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401911460
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401906763
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920811
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401906795
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401918058
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401917955
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401921878
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401919008
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401917921
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401928469
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401926070
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401925822
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401924955
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920710
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401919738
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401911401
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401911256
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920966
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401919022
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920430
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401921647
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401926735
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401926146
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401925711
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401924780
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401923264
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401922510
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401922233
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401921749
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401921268
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401921032
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920907
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920870
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920860
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920748
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920743
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920239
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920078
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401919810
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401919204
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401919203
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401919202
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401918997
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401917985
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401912216
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401911038
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401911036
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401911035
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401911034
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401911033
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401909546
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401902283
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401921877
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401925842
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401919205
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401911037
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401909518
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401920359
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401918989
+ },
+ {
+  "code": "SETTLED_GAME_NEVER_SCORED",
+  "severity": "CRITICAL",
+  "espn_game_id": 401912233
+ },
+ {
   "code": "UNRESOLVED_IDENTITY_MATERIAL",
   "severity": "WARNING",
   "team_id": "T0168",
@@ -50,14 +365,14 @@
  {
   "code": "TBD_GAME_UNPROTECTED",
   "severity": "WARNING",
-  "espn_game_id": 401909776,
+  "espn_game_id": 401925960,
   "date_placeholder": "2026-12-02T05:00:00+00:00",
   "last_live_observation": "2026-10-06T18:39:51.932381+00:00"
  },
  {
   "code": "TBD_GAME_UNPROTECTED",
   "severity": "WARNING",
-  "espn_game_id": 401925960,
+  "espn_game_id": 401909776,
   "date_placeholder": "2026-12-02T05:00:00+00:00",
   "last_live_observation": "2026-10-06T18:39:51.932381+00:00"
  },
@@ -87,27 +402,6 @@
   "espn_game_id": 401921421,
   "sdv": "249 vs 326",
   "espn": "326 vs 249"
- },
- {
-  "code": "SCHEDULE_IDENTITY_RECONCILED",
-  "severity": "WARNING",
-  "espn_game_id": 401929280,
-  "sdv": "-1 vs 222",
-  "espn": "222 vs 2603"
- },
- {
-  "code": "SCHEDULE_IDENTITY_RECONCILED",
-  "severity": "WARNING",
-  "espn_game_id": 401929279,
-  "sdv": "-1 vs 218",
-  "espn": "219 vs 218"
- },
- {
-  "code": "SCHEDULE_IDENTITY_RECONCILED",
-  "severity": "WARNING",
-  "espn_game_id": 401929278,
-  "sdv": "-1 vs 2325",
-  "espn": "2182 vs 2325"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
@@ -147,14 +441,14 @@
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401926007,
+  "espn_game_id": 401925840,
   "last_listed": "2026-10-06T18:39:34.935495+00:00",
   "latest_fetch_of_date": "2026-11-17T00:15:13.828089+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401925840,
+  "espn_game_id": 401926007,
   "last_listed": "2026-10-06T18:39:34.935495+00:00",
   "latest_fetch_of_date": "2026-11-17T00:15:13.828089+00:00"
  },
@@ -189,14 +483,14 @@
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401925957,
+  "espn_game_id": 401928399,
   "last_listed": "2026-10-06T18:39:43.928136+00:00",
   "latest_fetch_of_date": "2026-11-25T23:06:01.020200+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401928399,
+  "espn_game_id": 401925957,
   "last_listed": "2026-10-06T18:39:43.928136+00:00",
   "latest_fetch_of_date": "2026-11-25T23:06:01.020200+00:00"
  },
@@ -224,14 +518,14 @@
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401909776,
+  "espn_game_id": 401925960,
   "last_listed": "2026-10-06T18:39:51.932381+00:00",
   "latest_fetch_of_date": "2026-12-03T22:13:55.602016+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401925960,
+  "espn_game_id": 401909776,
   "last_listed": "2026-10-06T18:39:51.932381+00:00",
   "latest_fetch_of_date": "2026-12-03T22:13:55.602016+00:00"
  },
@@ -240,28 +534,28 @@
   "severity": "WARNING",
   "espn_game_id": 401926011,
   "last_listed": "2026-10-06T18:39:54.941959+00:00",
-  "latest_fetch_of_date": "2026-12-04T10:21:30.939432+00:00"
+  "latest_fetch_of_date": "2026-12-04T19:15:41.043809+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
   "espn_game_id": 401925961,
   "last_listed": "2026-10-06T18:39:55.936677+00:00",
-  "latest_fetch_of_date": "2026-12-04T10:21:31.942421+00:00"
- },
- {
-  "code": "FALLBACK_GAME_DISAPPEARED",
-  "severity": "WARNING",
-  "espn_game_id": 401926012,
-  "last_listed": "2026-10-06T18:39:58.954890+00:00",
-  "latest_fetch_of_date": "2026-12-04T10:21:34.945831+00:00"
+  "latest_fetch_of_date": "2026-12-04T19:15:42.043118+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
   "espn_game_id": 401919764,
   "last_listed": "2026-10-06T18:39:58.954890+00:00",
-  "latest_fetch_of_date": "2026-12-04T10:21:34.945831+00:00"
+  "latest_fetch_of_date": "2026-12-04T19:15:45.046773+00:00"
+ },
+ {
+  "code": "FALLBACK_GAME_DISAPPEARED",
+  "severity": "WARNING",
+  "espn_game_id": 401926012,
+  "last_listed": "2026-10-06T18:39:58.954890+00:00",
+  "latest_fetch_of_date": "2026-12-04T19:15:45.046773+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
