@@ -1,80 +1,79 @@
-# Prospective readiness / observability — 2026-12-04T19:15:53.980147+00:00
+# Prospective readiness / observability — 2026-12-05T01:56:08.501918+00:00
 
-Window: 2026-12-04T19:15:53.980147+00:00 → 2026-12-11T19:15:53.980147+00:00. Operational report: nothing here predicts or tunes anything.
+Window: 2026-12-05T01:56:08.501918+00:00 → 2026-12-12T01:56:08.501918+00:00. Operational report: nothing here predicts or tunes anything.
 
-**ALERTS: 63 CRITICAL, 58 WARNING**
+**ALERTS: 0 CRITICAL, 59 WARNING**
 
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401921879
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401921066
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401917556
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401911460
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401906763
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920811
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401906795
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401918058
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401917955
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401921878
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401919008
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401917921
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401928469
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401926070
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401925822
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401924955
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920710
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401919738
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401911401
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401911256
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920966
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401919022
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920430
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401921647
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401926735
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401926146
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401925711
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401924780
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401923264
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401922510
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401922233
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401921749
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401921268
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401921032
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920907
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920870
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920860
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920748
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920743
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920239
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401920078
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401919810
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401919204
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401919203
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401919202
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401918997
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401917985
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401912216
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401911038
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401911036
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401911035
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401911034
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401911033
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401909546
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401902283
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401921877
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401925842
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401919205
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401911037
-* `CRITICAL` **SETTLED_GAME_NEVER_SCORED** — espn_game_id=401909518
+* `WARNING` **UNRESOLVED_IDENTITY_MATERIAL** — team_id=T0168, minutes_at_stake=22.7
+* `WARNING` **TBD_GAME_UNPROTECTED** — espn_game_id=401926007, date_placeholder=2026-11-15T05:00:00+00:00, last_live_observation=2026-10-06T18:39:34.935495+00:00
+* `WARNING` **TBD_GAME_UNPROTECTED** — espn_game_id=401920545, date_placeholder=2026-11-17T05:00:00+00:00, last_live_observation=2026-10-06T18:39:36.925904+00:00
+* `WARNING` **TBD_GAME_UNPROTECTED** — espn_game_id=401926008, date_placeholder=2026-11-22T05:00:00+00:00, last_live_observation=2026-10-06T18:39:41.933236+00:00
+* `WARNING` **TBD_GAME_UNPROTECTED** — espn_game_id=401928399, date_placeholder=2026-11-24T05:00:00+00:00, last_live_observation=2026-10-06T18:39:43.928136+00:00
+* `WARNING` **TBD_GAME_UNPROTECTED** — espn_game_id=401926009, date_placeholder=2026-11-27T05:00:00+00:00, last_live_observation=2026-10-06T18:39:46.925648+00:00
+* `WARNING` **TBD_GAME_UNPROTECTED** — espn_game_id=401926010, date_placeholder=2026-11-28T05:00:00+00:00, last_live_observation=2026-10-06T18:39:47.934573+00:00
+* `WARNING` **TBD_GAME_UNPROTECTED** — espn_game_id=401909776, date_placeholder=2026-12-02T05:00:00+00:00, last_live_observation=2026-10-06T18:39:51.932381+00:00
+* `WARNING` **TBD_GAME_UNPROTECTED** — espn_game_id=401925960, date_placeholder=2026-12-02T05:00:00+00:00, last_live_observation=2026-10-06T18:39:51.932381+00:00
+* `WARNING` **TBD_GAME_UNPROTECTED** — espn_game_id=401928854, date_placeholder=2026-11-14T05:00:00+00:00, last_live_observation=2026-10-09T06:21:42.868071+00:00
+* `WARNING` **SCHEDULE_RECONCILIATION_AMBIGUOUS** — espn_game_id=401925923, sdv_game_id=401931195
+* `WARNING` **SCHEDULE_ORIENTATION_RECONCILED** — espn_game_id=401918975, sdv=2439 vs 2567, espn=2567 vs 2439
+* `WARNING` **SCHEDULE_ORIENTATION_RECONCILED** — espn_game_id=401921421, sdv=249 vs 326, espn=326 vs 249
+* `WARNING` **SCHEDULE_IDENTITY_RECONCILED** — espn_game_id=401928470, sdv=2348 vs 3166, espn=2348 vs 2027
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925953, last_listed=2026-10-06T05:09:07.649611+00:00, latest_fetch_of_date=2026-11-03T21:41:52.747318+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401926005, last_listed=2026-10-06T05:09:08.644907+00:00, latest_fetch_of_date=2026-11-05T01:57:10.361102+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925954, last_listed=2026-10-06T05:09:10.609019+00:00, latest_fetch_of_date=2026-11-06T23:34:38.119968+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401928387, last_listed=2026-10-06T05:09:10.609019+00:00, latest_fetch_of_date=2026-11-06T23:34:38.119968+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401926006, last_listed=2026-10-06T05:09:12.634285+00:00, latest_fetch_of_date=2026-11-08T23:09:47.718359+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401926007, last_listed=2026-10-06T18:39:34.935495+00:00, latest_fetch_of_date=2026-11-17T00:15:13.828089+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925840, last_listed=2026-10-06T18:39:34.935495+00:00, latest_fetch_of_date=2026-11-17T00:15:13.828089+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925955, last_listed=2026-10-06T18:39:36.925904+00:00, latest_fetch_of_date=2026-11-19T04:57:22.109383+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401920545, last_listed=2026-10-06T18:39:36.925904+00:00, latest_fetch_of_date=2026-11-19T04:57:22.109383+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925956, last_listed=2026-10-06T18:39:39.938021+00:00, latest_fetch_of_date=2026-11-21T23:31:14.638395+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401926008, last_listed=2026-10-06T18:39:41.933236+00:00, latest_fetch_of_date=2026-11-24T01:40:44.132073+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401928399, last_listed=2026-10-06T18:39:43.928136+00:00, latest_fetch_of_date=2026-11-25T23:06:01.020200+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925957, last_listed=2026-10-06T18:39:43.928136+00:00, latest_fetch_of_date=2026-11-25T23:06:01.020200+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401926009, last_listed=2026-10-06T18:39:46.925648+00:00, latest_fetch_of_date=2026-11-28T21:19:56.599634+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401926010, last_listed=2026-10-06T18:39:47.934573+00:00, latest_fetch_of_date=2026-11-29T21:35:00.968791+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925959, last_listed=2026-10-06T18:39:47.934573+00:00, latest_fetch_of_date=2026-11-29T21:35:00.968791+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401909776, last_listed=2026-10-06T18:39:51.932381+00:00, latest_fetch_of_date=2026-12-03T22:13:55.602016+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925960, last_listed=2026-10-06T18:39:51.932381+00:00, latest_fetch_of_date=2026-12-03T22:13:55.602016+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401926011, last_listed=2026-10-06T18:39:54.941959+00:00, latest_fetch_of_date=2026-12-05T01:55:55.096097+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925961, last_listed=2026-10-06T18:39:55.936677+00:00, latest_fetch_of_date=2026-12-05T01:55:56.110541+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401926012, last_listed=2026-10-06T18:39:58.954890+00:00, latest_fetch_of_date=2026-12-05T01:55:59.146738+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401919764, last_listed=2026-10-06T18:39:58.954890+00:00, latest_fetch_of_date=2026-12-05T01:55:59.146738+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925962, last_listed=2026-10-06T18:40:02.936853+00:00, latest_fetch_of_date=2026-11-04T06:50:15.348055+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401923397, last_listed=2026-10-06T18:40:10.927353+00:00, latest_fetch_of_date=2026-11-11T06:50:45.474724+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925963, last_listed=2026-10-06T18:40:20.969617+00:00, latest_fetch_of_date=2026-11-04T06:50:33.304950+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925964, last_listed=2026-10-06T18:40:23.929054+00:00, latest_fetch_of_date=2026-11-04T06:50:36.313511+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925965, last_listed=2026-10-06T18:40:27.963859+00:00, latest_fetch_of_date=2026-11-04T06:50:40.292485+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401921044, last_listed=2026-10-06T18:40:32.003643+00:00, latest_fetch_of_date=2026-11-04T06:50:44.310353+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925966, last_listed=2026-10-06T18:40:34.965674+00:00, latest_fetch_of_date=2026-11-04T06:50:47.316253+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925967, last_listed=2026-10-06T18:40:37.989944+00:00, latest_fetch_of_date=2026-11-04T06:50:50.299203+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925968, last_listed=2026-10-06T18:40:41.956594+00:00, latest_fetch_of_date=2026-11-04T06:50:54.300854+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925969, last_listed=2026-10-06T18:40:44.928704+00:00, latest_fetch_of_date=2026-10-28T06:56:50.422035+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925970, last_listed=2026-10-06T18:40:48.939771+00:00, latest_fetch_of_date=2026-11-04T06:51:01.304780+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925971, last_listed=2026-10-06T18:40:51.931924+00:00, latest_fetch_of_date=2026-10-29T06:19:08.985735+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925972, last_listed=2026-10-06T18:40:58.948406+00:00, latest_fetch_of_date=2026-11-04T06:51:11.354604+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925973, last_listed=2026-10-06T18:41:02.944498+00:00, latest_fetch_of_date=2026-11-04T06:51:15.315508+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925974, last_listed=2026-10-06T18:41:05.929193+00:00, latest_fetch_of_date=2026-10-28T06:57:11.542809+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925975, last_listed=2026-10-06T18:41:10.060897+00:00, latest_fetch_of_date=2026-11-04T06:51:22.304975+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925976, last_listed=2026-10-06T18:41:12.944999+00:00, latest_fetch_of_date=2026-11-04T06:51:25.300253+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925977, last_listed=2026-10-06T18:41:17.102770+00:00, latest_fetch_of_date=2026-11-04T06:51:29.292835+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925978, last_listed=2026-10-06T18:41:19.933217+00:00, latest_fetch_of_date=2026-10-28T06:57:25.620855+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401928854, last_listed=2026-10-09T06:21:42.868071+00:00, latest_fetch_of_date=2026-11-15T23:53:08.611486+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401925931, last_listed=2026-10-06T18:40:29.933394+00:00, latest_fetch_of_date=2026-11-04T06:50:42.365915+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401928867, last_listed=2026-10-09T06:22:40.772706+00:00, latest_fetch_of_date=2026-11-04T06:50:44.310353+00:00
+* `WARNING` **FALLBACK_GAME_DISAPPEARED** — espn_game_id=401918451, last_listed=2026-10-24T06:20:55.345271+00:00, latest_fetch_of_date=2026-11-11T02:35:17.935340+00:00
 
 ## 1-8. Readiness (teams with a game in the window)
 
 | question | answer |
 |---|---|
-| 1. teams with a game in the window | 360 |
-| 2. roster confidence | CONFIRMED 353, LIKELY 5, UNKNOWN 2 |
-| 3. valid expected rotation | 358 |
-| 4. identities sufficient (CONFIRMED / LIKELY) | 358 |
-| 5. baseline projection possible | 360 |
-| 6. P-ROSTER-1 input substitution / continuity correction | 358 / 352 |
+| 1. teams with a game in the window | 358 |
+| 2. roster confidence | CONFIRMED 352, LIKELY 4, UNKNOWN 2 |
+| 3. valid expected rotation | 356 |
+| 4. identities sufficient (CONFIRMED / LIKELY) | 356 |
+| 5. baseline projection possible | 358 |
+| 6. P-ROSTER-1 input substitution / continuity correction | 356 / 351 |
 | 7. currently unscorable | 17 |
 | next game's tip time still TBD in ESPN (00:00 ET placeholder) | 1 |
 
@@ -87,15 +86,15 @@ Window: 2026-12-04T19:15:53.980147+00:00 → 2026-12-11T19:15:53.980147+00:00. O
 * `T0135` (next game 401921033): next game vs non-D-I opponent (outside the experiment)
 * `T0177` (next game 401911282): next game vs non-D-I opponent (outside the experiment)
 * `T0204` (next game 401921144): next game vs non-D-I opponent (outside the experiment)
+* `T0215` (next game 401920417): next game vs non-D-I opponent (outside the experiment)
 * `T0226` (next game 401926797): next game vs non-D-I opponent (outside the experiment)
-* `T0229` (next game 401927393): next game vs non-D-I opponent (outside the experiment)
 * `T0245` (next game 401922294): next game vs non-D-I opponent (outside the experiment)
 * `T0256` (next game 401922226): next game vs non-D-I opponent (outside the experiment)
-* `T0259` (next game 401927390): next game vs non-D-I opponent (outside the experiment)
-* `T0268` (next game 401926079): next game vs non-D-I opponent (outside the experiment)
 * `T0319` (next game 401929050): next game vs non-D-I opponent (outside the experiment)
+* `T0331` (next game 401932955): next game vs non-D-I opponent (outside the experiment)
 * `T0335` (next game 401917922): next game vs non-D-I opponent (outside the experiment)
 * `T0372` (next game 401917907): next game vs non-D-I opponent (outside the experiment)
+* `T0373` (next game 401929037): next game vs non-D-I opponent (outside the experiment)
 * `T0374` (next game 401922255): next game vs non-D-I opponent (outside the experiment)
 
 ## Schedule completeness (Wave 11: SDV first, ESPN fallback when absent)
@@ -107,15 +106,15 @@ Window: 2026-12-04T19:15:53.980147+00:00 → 2026-12-11T19:15:53.980147+00:00. O
 | ESPN rows excluded (fail closed) | 1 |
 | — ambiguous_reconciliation | 1 |
 | shared SDV/ESPN games | 6078 |
-| — exact match | 5902 |
-| — field-reconciled to ESPN (game stays SDV-native) | 176 |
+| — exact match | 5880 |
+| — field-reconciled to ESPN (game stays SDV-native) | 198 |
 | —— conference_competition | 73 |
 | —— neutral_site | 1 |
 | —— notes | 5 |
-| —— teams | 77 |
-| —— tip | 47 |
+| —— teams | 78 |
+| —— tip | 68 |
 | —— venue | 52 |
-| —— teams: different_teams | 0 |
+| —— teams: different_teams | 1 |
 | —— teams: orientation_swap | 2 |
 | —— teams: team_metadata | 75 |
 | — unresolved (ESPN row not a valid observation; SDV kept) | 0 |
@@ -126,19 +125,19 @@ Window: 2026-12-04T19:15:53.980147+00:00 → 2026-12-11T19:15:53.980147+00:00. O
 
 | measure | games |
 |---|---|
-| games total (D-I vs D-I / all) | 280 / 338 |
-| announced tip | 278 |
+| games total (D-I vs D-I / all) | 272 / 329 |
+| announced tip | 270 |
 | TBD / placeholder / unknown | 2 |
-| schedule source: SDV | 276 |
+| schedule source: SDV | 268 |
 | schedule source: ESPN fallback (absent from SDV) | 4 |
 | on the live scoreboard but ABSENT from both projection sources | 0 |
-| valid pre-game snapshot available now | 114 |
-| baseline projection possible | 280 |
-| P-ROSTER-1 eligible (a side with input substitution) | 280 |
-| roster status (both sides CONFIRMED) | 271 |
-| currently at risk of becoming unscorable | 8 |
+| valid pre-game snapshot available now | 116 |
+| baseline projection possible | 272 |
+| P-ROSTER-1 eligible (a side with input substitution) | 272 |
+| roster status (both sides CONFIRMED) | 264 |
+| currently at risk of becoming unscorable | 1 |
 
-* inside the 30 h window without a snapshot for every version: 8
+* TBD time: no live 'pre' observation after the latest snapshot yet: 1
 
 ## Opening-week observability (per game)
 
@@ -146,55 +145,6 @@ TBD = ESPN has not set the tip time (00:00 ET placeholder). After the placeholde
 
 | tip | game | home | away | in exp. | pure-0.2.0 | pure-0.3.0 | pure-0.4.0 | pure-0.5.0 | pure-0.5.0+roster | roster snapshot | confidence | P-ROSTER-1 eligible | gate | settled | scored |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01T21:00 | 401921159 | T0253 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-01T22:00 | 401906785 | T0034 | T0051 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-01T23:00 | 401929615 | T0348 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-01T23:00 | 401923307 | T0146 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-01T23:00 | 401911819 | T0316 | T0247 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-01T23:30 | 401920683 | T0294 | T0083 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-01T23:30 | 401929440 | T0169 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-01T23:30 | 401921778 | T0097 | T0100 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401906854 | T0303 | T0028 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401909710 | T0065 | T0099 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401929390 | T0212 | T0237 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401926822 | T0138 | T0198 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401926784 | T0029 | T0171 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/LIKELY | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401926114 | T0312 | T0104 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401926107 | T0200 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-02T00:00 | 401925814 | T0224 | T0326 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401925734 | T0061 | T0240 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401921874 | T0270 | T0218 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401921187 | T0098 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-02T00:00 | 401920978 | T0107 | T0166 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401920880 | T0185 | T0137 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401919830 | T0130 | T0371 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401918962 | T0071 | T0290 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401918457 | T0323 | T0336 | no | – | – | – | – | – | nan | CONFIRMED/LIKELY | yes | nan | yes | no |
-| 2026-12-02T00:00 | 401918077 | T0103 | T0001 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401917178 | T0096 | T0163 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401911382 | T0187 | T0310 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401911313 | T0102 | T0101 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401911243 | T0070 | T0120 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401911213 | T0023 | T0282 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401911203 | T0208 | T0052 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:00 | 401909537 | T0269 | T0366 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:30 | 401927354 | T0339 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-02T00:30 | 401927343 | T0194 | T0373 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:30 | 401926219 | T0239 | T0305 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/UNKNOWN | yes | VALID | yes | yes |
-| 2026-12-02T00:30 | 401925081 | T0262 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-02T00:30 | 401920762 | T0049 | T0175 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:30 | 401912712 | T0072 | T0005 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T00:30 | 401909528 | T0126 | T0317 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T01:00 | 401909790 | T0220 | T0259 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T01:00 | 401921873 | T0043 | T0080 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T01:00 | 401929412 | T0343 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-02T01:00 | 401929396 | T0349 | nan | no | – | – | – | – | – | nan | LIKELY/None | yes | nan | yes | no |
-| 2026-12-02T01:00 | 401927358 | T0039 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-02T01:00 | 401925689 | T0036 | T0168 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T01:00 | 401918973 | T0286 | T0298 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T01:00 | 401917969 | T0351 | T0265 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T01:00 | 401909507 | T0144 | T0355 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T01:00 | 401909496 | T0074 | T0092 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
 | 2026-12-02T02:00 | 401906870 | T0048 | T0115 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-02T02:00 | 401909744 | T0007 | T0251 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-02T02:00 | 401909731 | T0050 | T0073 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
@@ -210,108 +160,108 @@ TBD = ESPN has not set the tip time (00:00 ET placeholder). After the placeholde
 | 2026-12-02T02:30 | 401917554 | T0296 | T0216 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-02T03:00 | 401921875 | T0014 | T0264 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-02T03:00 | 401917553 | T0346 | T0255 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
-| 2026-12-02T05:00 TBD | 401925960 | T0043 | T0051 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | no | no |
 | 2026-12-02T05:00 TBD | 401909776 | T0036 | T0168 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | no | no |
-| 2026-12-02T16:00 | 401912233 | T0159 | T0235 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
+| 2026-12-02T05:00 TBD | 401925960 | T0043 | T0051 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | no | no |
+| 2026-12-02T16:00 | 401912233 | T0159 | T0235 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-02T16:00 | 401911396 | T0210 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-02T17:00 | 401918989 | T0106 | T0219 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
+| 2026-12-02T17:00 | 401918989 | T0106 | T0219 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-02T23:00 | 401926208 | T0321 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-02T23:00 | 401920359 | T0077 | T0054 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/LIKELY | yes | PENDING | yes | no |
-| 2026-12-02T23:30 | 401921877 | T0060 | T0062 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-02T23:30 | 401925842 | T0299 | T0236 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-02T23:30 | 401919205 | T0044 | T0274 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-02T23:30 | 401911037 | T0203 | T0056 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-02T23:30 | 401909518 | T0024 | T0353 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
+| 2026-12-02T23:00 | 401920359 | T0077 | T0054 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/LIKELY | yes | VALID | yes | yes |
+| 2026-12-02T23:30 | 401921877 | T0060 | T0062 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-02T23:30 | 401925842 | T0299 | T0236 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-02T23:30 | 401919205 | T0044 | T0274 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-02T23:30 | 401911037 | T0203 | T0056 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-02T23:30 | 401909518 | T0024 | T0353 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-03T00:00 | 401926839 | T0058 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
 | 2026-12-03T00:00 | 401926758 | T0225 | nan | no | – | – | – | – | – | nan | LIKELY/None | yes | nan | yes | no |
-| 2026-12-03T00:00 | 401926735 | T0202 | T0302 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401926146 | T0133 | T0347 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401925711 | T0287 | T0324 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401924780 | T0232 | T0297 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401923264 | T0207 | T0206 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401922510 | T0042 | T0315 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
+| 2026-12-03T00:00 | 401926735 | T0202 | T0302 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401926146 | T0133 | T0347 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401925711 | T0287 | T0324 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401924780 | T0232 | T0297 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401923264 | T0207 | T0206 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401922510 | T0042 | T0315 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-03T00:00 | 401922242 | T0030 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-03T00:00 | 401922233 | T0367 | T0150 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401921749 | T0189 | T0241 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401921268 | T0193 | T0231 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401921032 | T0341 | T0135 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401920907 | T0026 | T0178 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401920870 | T0337 | T0244 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401920860 | T0129 | T0160 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401920748 | T0055 | T0053 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401920743 | T0227 | T0181 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401920239 | T0192 | T0076 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401920078 | T0215 | T0211 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401919810 | T0334 | T0084 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401919204 | T0151 | T0330 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401919203 | T0332 | T0196 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401919202 | T0263 | T0350 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401918997 | T0032 | T0374 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401917985 | T0223 | T0248 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401912216 | T0059 | T0022 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401911038 | T0090 | T0311 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401911036 | T0320 | T0179 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401911035 | T0222 | T0087 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401911034 | T0088 | T0186 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401911033 | T0165 | T0174 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401909546 | T0329 | T0308 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:00 | 401902283 | T0180 | T0340 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:15 | 401920430 | T0121 | T0047 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:15 | 401921647 | T0045 | T0108 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:30 | 401919022 | T0003 | T0277 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T00:45 | 401920966 | T0242 | T0359 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T01:00 | 401917921 | T0112 | T0335 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
+| 2026-12-03T00:00 | 401922233 | T0367 | T0150 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401921749 | T0189 | T0241 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401921268 | T0193 | T0231 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401921032 | T0341 | T0135 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401920907 | T0026 | T0178 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401920870 | T0337 | T0244 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401920860 | T0129 | T0160 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401920748 | T0055 | T0053 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401920743 | T0227 | T0181 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401920239 | T0192 | T0076 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401920078 | T0215 | T0211 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401919810 | T0334 | T0084 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401919204 | T0151 | T0330 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401919203 | T0332 | T0196 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401919202 | T0263 | T0350 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401918997 | T0032 | T0374 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401917985 | T0223 | T0248 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401912216 | T0059 | T0022 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401911038 | T0090 | T0311 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401911036 | T0320 | T0179 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401911035 | T0222 | T0087 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401911034 | T0088 | T0186 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401911033 | T0165 | T0174 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401909546 | T0329 | T0308 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:00 | 401902283 | T0180 | T0340 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:15 | 401920430 | T0121 | T0047 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:15 | 401921647 | T0045 | T0108 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:30 | 401919022 | T0003 | T0277 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T00:45 | 401920966 | T0242 | T0359 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T01:00 | 401917921 | T0112 | T0335 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-03T01:00 | 401929367 | T0360 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-03T01:00 | 401928469 | T0152 | T0228 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T01:00 | 401926070 | T0201 | T0217 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
+| 2026-12-03T01:00 | 401928469 | T0152 | T0228 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T01:00 | 401926070 | T0201 | T0217 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-03T01:00 | 401925867 | T0094 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-03T01:00 | 401925822 | T0246 | T0105 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T01:00 | 401924955 | T0145 | T0345 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T01:00 | 401920710 | T0134 | T0245 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T01:00 | 401919738 | T0046 | T0188 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T01:00 | 401911401 | T0091 | T0352 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T01:00 | 401911256 | T0063 | T0170 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T01:30 | 401921878 | T0075 | T0089 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T01:30 | 401919008 | T0289 | T0313 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T02:00 | 401918058 | T0118 | T0013 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T02:00 | 401917955 | T0328 | T0173 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T02:15 | 401906763 | T0238 | T0155 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T02:15 | 401920811 | T0111 | T0012 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T02:15 | 401906795 | T0158 | T0033 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
+| 2026-12-03T01:00 | 401925822 | T0246 | T0105 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T01:00 | 401924955 | T0145 | T0345 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T01:00 | 401920710 | T0134 | T0245 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T01:00 | 401919738 | T0046 | T0188 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T01:00 | 401911401 | T0091 | T0352 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T01:00 | 401911256 | T0063 | T0170 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T01:30 | 401921878 | T0075 | T0089 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T01:30 | 401919008 | T0289 | T0313 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T02:00 | 401918058 | T0118 | T0013 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T02:00 | 401917955 | T0328 | T0173 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T02:15 | 401906763 | T0238 | T0155 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T02:15 | 401920811 | T0111 | T0012 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T02:15 | 401906795 | T0158 | T0033 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-03T03:00 | 401929187 | T0213 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-03T03:00 | 401921066 | T0278 | T0249 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T03:00 | 401917556 | T0280 | T0131 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T03:00 | 401911460 | T0250 | T0132 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T03:30 | 401921879 | T0016 | T0124 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | PENDING | yes | no |
-| 2026-12-03T23:00 | 401916292 | T0043 | T0319 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-03T23:00 | 401920696 | T0123 | T0079 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
+| 2026-12-03T03:00 | 401921066 | T0278 | T0249 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T03:00 | 401917556 | T0280 | T0131 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T03:00 | 401911460 | T0250 | T0132 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T03:30 | 401921879 | T0016 | T0124 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T23:00 | 401916292 | T0043 | T0319 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-03T23:00 | 401920696 | T0123 | T0079 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-04T00:00 | 401925752 | T0184 | nan | no | – | – | – | – | – | nan | UNKNOWN/None | no | nan | yes | no |
-| 2026-12-04T00:00 | 401922225 | T0256 | T0344 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
+| 2026-12-04T00:00 | 401922225 | T0256 | T0344 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-04T00:00 | 401922056 | T0272 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-04T00:00 | 401921143 | T0204 | T0119 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T00:00 | 401920203 | T0314 | T0191 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T00:00 | 401911281 | T0370 | T0177 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
+| 2026-12-04T00:00 | 401921143 | T0204 | T0119 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T00:00 | 401920203 | T0314 | T0191 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T00:00 | 401911281 | T0370 | T0177 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-04T00:00 | 401911204 | T0208 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
 | 2026-12-04T00:30 | 401926155 | T0283 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-04T00:30 | 401919206 | T0325 | T0258 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T01:00 | 401928626 | T0172 | T0300 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T01:00 | 401928391 | T0025 | T0331 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T01:00 | 401925068 | T0252 | T0136 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T01:00 | 401920955 | T0041 | T0125 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
+| 2026-12-04T00:30 | 401919206 | T0325 | T0258 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T01:00 | 401928626 | T0172 | T0300 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T01:00 | 401928391 | T0025 | T0331 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T01:00 | 401925068 | T0252 | T0136 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T01:00 | 401920955 | T0041 | T0125 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-04T01:00 | 401920850 | T0363 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | yes | no |
-| 2026-12-04T01:00 | 401919207 | T0127 | T0327 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T01:00 | 401913419 | T0261 | T0068 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T01:00 | 401913417 | T0257 | T0038 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T01:00 | 401911526 | T0254 | T0142 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T01:30 | 401913418 | T0117 | T0143 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T02:00 | 401913420 | T0361 | T0318 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T02:30 | 401917378 | T0342 | T0279 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T03:00 | 401917379 | T0260 | T0008 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T03:00 | 401917376 | T0140 | T0015 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T03:00 | 401917375 | T0139 | T0333 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T03:00 | 401917374 | T0209 | T0009 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T03:00 | 401913416 | T0267 | T0154 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
-| 2026-12-04T03:30 | 401917377 | T0358 | T0356 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | yes | no |
+| 2026-12-04T01:00 | 401919207 | T0127 | T0327 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T01:00 | 401913419 | T0261 | T0068 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T01:00 | 401913417 | T0257 | T0038 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T01:00 | 401911526 | T0254 | T0142 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T01:30 | 401913418 | T0117 | T0143 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T02:00 | 401913420 | T0361 | T0318 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T02:30 | 401917378 | T0342 | T0279 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T03:00 | 401917379 | T0260 | T0008 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T03:00 | 401917376 | T0140 | T0015 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T03:00 | 401917375 | T0139 | T0333 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T03:00 | 401917374 | T0209 | T0009 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T03:00 | 401913416 | T0267 | T0154 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
+| 2026-12-04T03:30 | 401917377 | T0358 | T0356 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | VALID | yes | yes |
 | 2026-12-04T21:00 | 401926079 | T0268 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
 | 2026-12-04T23:00 | 401924706 | T0373 | T0083 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
 | 2026-12-04T23:00 | 401911708 | T0304 | T0331 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
@@ -437,25 +387,25 @@ TBD = ESPN has not set the tip time (00:00 ET placeholder). After the placeholde
 | 2026-12-06T00:00 | 401912234 | T0163 | T0159 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
 | 2026-12-06T00:00 | 401911383 | T0287 | T0187 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
 | 2026-12-06T00:00 | 401909557 | T0051 | T0353 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T00:30 | 401929280 | T0100 | T0295 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T01:00 | 401920985 | T0298 | T0369 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T01:00 | 401920763 | T0175 | T0239 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T01:00 | 401917559 | T0265 | T0338 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T01:00 | 401913424 | T0261 | T0067 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T01:00 | 401911350 | T0352 | T0280 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T01:00 | 401909777 | T0036 | T0270 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T01:00 | 401909547 | T0189 | T0329 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T01:30 | 401929290 | T0025 | T0214 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T01:30 | 401929193 | T0095 | T0289 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T01:30 | 401913425 | T0117 | T0318 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T02:00 | 401917383 | T0015 | T0356 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T02:00 | 401917380 | T0279 | T0008 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T02:00 | 401913423 | T0361 | T0143 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T02:00 | 401911474 | T0011 | T0346 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T03:00 | 401917384 | T0140 | T0358 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T03:00 | 401909765 | T0018 | T0017 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T04:30 | 401926138 | T0014 | T0213 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
-| 2026-12-06T05:00 TBD | 401925961 | T0121 | T0051 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T00:30 | 401929280 | T0100 | T0295 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T01:00 | 401920985 | T0298 | T0369 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T01:00 | 401920763 | T0175 | T0239 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T01:00 | 401917559 | T0265 | T0338 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T01:00 | 401913424 | T0261 | T0067 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T01:00 | 401911350 | T0352 | T0280 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T01:00 | 401909777 | T0036 | T0270 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T01:00 | 401909547 | T0189 | T0329 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T01:30 | 401929290 | T0025 | T0214 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T01:30 | 401929193 | T0095 | T0289 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T01:30 | 401913425 | T0117 | T0318 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T02:00 | 401917383 | T0015 | T0356 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T02:00 | 401917380 | T0279 | T0008 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T02:00 | 401913423 | T0361 | T0143 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T02:00 | 401911474 | T0011 | T0346 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T03:00 | 401917384 | T0140 | T0358 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T03:00 | 401909765 | T0018 | T0017 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T04:30 | 401926138 | T0014 | T0213 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-06T05:00 TBD | 401925961 | T0121 | T0051 | yes | ✓ | ✓ | ✓ | ✓ | ✓ | 20261125T201712Z | CONFIRMED/CONFIRMED | yes | nan | no | no |
 | 2026-12-06T17:00 | 401906776 | T0031 | T0123 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
 | 2026-12-06T17:00 | 401921881 | T0089 | T0059 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
 | 2026-12-06T17:00 | 401921822 | T0290 | T0302 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
@@ -546,3 +496,52 @@ TBD = ESPN has not set the tip time (00:00 ET placeholder). After the placeholde
 | 2026-12-09T00:00 | 401909721 | T0086 | T0190 | yes | – | – | – | – | – | nan | CONFIRMED/LIKELY | yes | nan | no | no |
 | 2026-12-09T00:00 | 401909539 | T0269 | T0205 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
 | 2026-12-09T00:30 | 401921135 | T0309 | T0349 | yes | – | – | – | – | – | nan | CONFIRMED/LIKELY | yes | nan | no | no |
+| 2026-12-09T00:30 | 401921806 | T0047 | T0348 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T00:30 | 401911283 | T0194 | T0177 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T01:00 | 401906871 | T0115 | T0219 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T01:00 | 401921884 | T0096 | T0075 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T01:00 | 401929369 | T0360 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-09T01:00 | 401929000 | T0315 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-09T01:00 | 401927359 | T0039 | T0325 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T01:00 | 401926870 | T0288 | T0127 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T01:00 | 401925110 | T0152 | T0136 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T01:00 | 401919052 | T0301 | T0167 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T01:00 | 401918974 | T0286 | T0306 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T02:00 | 401906786 | T0069 | T0034 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T02:00 | 401928815 | T0005 | T0263 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T02:00 | 401922265 | T0038 | T0254 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T02:00 | 401922234 | T0017 | T0367 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T02:00 | 401922034 | T0068 | T0344 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T02:00 | 401921885 | T0128 | T0270 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T02:00 | 401920723 | T0154 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-09T02:00 | 401911351 | T0352 | T0262 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T02:00 | 401909802 | T0221 | T0044 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T02:00 | 401909509 | T0144 | T0146 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T02:30 | 401917563 | T0141 | T0016 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T03:00 | 401929457 | T0278 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-09T03:00 | 401925924 | T0124 | T0117 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T03:00 | 401925918 | T0267 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-09T03:00 | 401921736 | T0006 | T0237 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T03:00 | 401911475 | T0011 | T0139 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T05:00 TBD | 401919764 | T0100 | T0078 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T16:00 | 401923326 | T0275 | T0353 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T19:00 | 401925951 | T0318 | T0125 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T21:00 | 401926230 | T0195 | T0276 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T22:00 | 401919010 | T0313 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-09T23:00 | 401909712 | T0099 | T0130 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T23:00 | 401921034 | T0326 | T0135 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T23:00 | 401911316 | T0101 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-09T23:30 | 401925859 | T0097 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-09T23:30 | 401921887 | T0080 | T0061 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T23:30 | 401921013 | T0064 | T0201 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-09T23:30 | 401909519 | T0024 | T0273 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-10T00:00 | 401937694 | T0084 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-10T00:00 | 401931656 | T0105 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-10T00:00 | 401928832 | T0327 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-10T00:00 | 401926790 | T0212 | T0156 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-10T00:00 | 401926148 | T0347 | T0343 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-10T00:00 | 401925900 | T0255 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-10T00:00 | 401924746 | T0021 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-10T00:00 | 401923265 | T0206 | nan | no | – | – | – | – | – | nan | CONFIRMED/None | yes | nan | no | no |
+| 2026-12-10T00:00 | 401921161 | T0253 | T0119 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
+| 2026-12-10T00:00 | 401920872 | T0373 | T0337 | yes | – | – | – | – | – | nan | CONFIRMED/CONFIRMED | yes | nan | no | no |
