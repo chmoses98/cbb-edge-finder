@@ -50,14 +50,14 @@
  {
   "code": "TBD_GAME_UNPROTECTED",
   "severity": "WARNING",
-  "espn_game_id": 401909776,
+  "espn_game_id": 401925960,
   "date_placeholder": "2026-12-02T05:00:00+00:00",
   "last_live_observation": "2026-10-06T18:39:51.932381+00:00"
  },
  {
   "code": "TBD_GAME_UNPROTECTED",
   "severity": "WARNING",
-  "espn_game_id": 401925960,
+  "espn_game_id": 401909776,
   "date_placeholder": "2026-12-02T05:00:00+00:00",
   "last_live_observation": "2026-10-06T18:39:51.932381+00:00"
  },
@@ -80,13 +80,6 @@
   "espn_game_id": 401918975,
   "sdv": "2439 vs 2567",
   "espn": "2567 vs 2439"
- },
- {
-  "code": "SCHEDULE_ORIENTATION_RECONCILED",
-  "severity": "WARNING",
-  "espn_game_id": 401921421,
-  "sdv": "249 vs 326",
-  "espn": "326 vs 249"
  },
  {
   "code": "SCHEDULE_IDENTITY_RECONCILED",
@@ -133,14 +126,14 @@
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401926007,
+  "espn_game_id": 401925840,
   "last_listed": "2026-10-06T18:39:34.935495+00:00",
   "latest_fetch_of_date": "2026-11-17T00:15:13.828089+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401925840,
+  "espn_game_id": 401926007,
   "last_listed": "2026-10-06T18:39:34.935495+00:00",
   "latest_fetch_of_date": "2026-11-17T00:15:13.828089+00:00"
  },
@@ -175,14 +168,14 @@
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401928399,
+  "espn_game_id": 401925957,
   "last_listed": "2026-10-06T18:39:43.928136+00:00",
   "latest_fetch_of_date": "2026-11-25T23:06:01.020200+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401925957,
+  "espn_game_id": 401928399,
   "last_listed": "2026-10-06T18:39:43.928136+00:00",
   "latest_fetch_of_date": "2026-11-25T23:06:01.020200+00:00"
  },
@@ -196,13 +189,6 @@
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401926010,
-  "last_listed": "2026-10-06T18:39:47.934573+00:00",
-  "latest_fetch_of_date": "2026-11-29T21:35:00.968791+00:00"
- },
- {
-  "code": "FALLBACK_GAME_DISAPPEARED",
-  "severity": "WARNING",
   "espn_game_id": 401925959,
   "last_listed": "2026-10-06T18:39:47.934573+00:00",
   "latest_fetch_of_date": "2026-11-29T21:35:00.968791+00:00"
@@ -210,9 +196,9 @@
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
-  "espn_game_id": 401909776,
-  "last_listed": "2026-10-06T18:39:51.932381+00:00",
-  "latest_fetch_of_date": "2026-12-03T22:13:55.602016+00:00"
+  "espn_game_id": 401926010,
+  "last_listed": "2026-10-06T18:39:47.934573+00:00",
+  "latest_fetch_of_date": "2026-11-29T21:35:00.968791+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
@@ -224,37 +210,44 @@
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
+  "espn_game_id": 401909776,
+  "last_listed": "2026-10-06T18:39:51.932381+00:00",
+  "latest_fetch_of_date": "2026-12-03T22:13:55.602016+00:00"
+ },
+ {
+  "code": "FALLBACK_GAME_DISAPPEARED",
+  "severity": "WARNING",
   "espn_game_id": 401926011,
   "last_listed": "2026-10-06T18:39:54.941959+00:00",
-  "latest_fetch_of_date": "2026-12-05T01:55:55.096097+00:00"
+  "latest_fetch_of_date": "2026-12-05T10:55:24.509872+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
   "espn_game_id": 401925961,
   "last_listed": "2026-10-06T18:39:55.936677+00:00",
-  "latest_fetch_of_date": "2026-12-05T01:55:56.110541+00:00"
+  "latest_fetch_of_date": "2026-12-05T10:55:25.505781+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
   "espn_game_id": 401926012,
   "last_listed": "2026-10-06T18:39:58.954890+00:00",
-  "latest_fetch_of_date": "2026-12-05T01:55:59.146738+00:00"
+  "latest_fetch_of_date": "2026-12-05T10:55:28.525543+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
   "espn_game_id": 401919764,
   "last_listed": "2026-10-06T18:39:58.954890+00:00",
-  "latest_fetch_of_date": "2026-12-05T01:55:59.146738+00:00"
+  "latest_fetch_of_date": "2026-12-05T10:55:28.525543+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
   "severity": "WARNING",
   "espn_game_id": 401925962,
   "last_listed": "2026-10-06T18:40:02.936853+00:00",
-  "latest_fetch_of_date": "2026-11-04T06:50:15.348055+00:00"
+  "latest_fetch_of_date": "2026-12-05T10:55:32.505158+00:00"
  },
  {
   "code": "FALLBACK_GAME_DISAPPEARED",
