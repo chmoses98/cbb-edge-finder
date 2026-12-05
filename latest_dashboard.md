@@ -1,10 +1,10 @@
-# P-ROSTER-1 prospective scoreboard — 20261204T195558Z
+# P-ROSTER-1 prospective scoreboard — 20261205T193429Z
 
 Locked protocol: `research/hypotheses/WAVE7.md` §7. Base = `pure-0.5.0` (frozen), P-ROSTER-1 = `pure-0.5.0+roster`, incumbent `pure-0.2.0` shown for reference. error = actual − projected home margin; paired Δ = |e_roster| − |e_base| (negative = P-ROSTER-1 better). Only games whose whole evidence chain passed the pre-tip gate are counted.
 
 ## Sample size first: **game 1 N = 215**
 
-Pre-tip gate: VALID 1441 · INVALID 1 · UNSCORABLE 0 · PENDING 19 (INVALID / UNSCORABLE games are never scored and never reconstructed; see `integrity_gate.csv`).
+Pre-tip gate: VALID 1459 · INVALID 1 · UNSCORABLE 0 · PENDING 68 (INVALID / UNSCORABLE games are never scored and never reconstructed; see `integrity_gate.csv`).
 
 Intervals need N ≥ 20 games on ≥ 10 distinct days; until then they are suppressed. **No table here decides anything during 2026–27.**
 
@@ -96,15 +96,15 @@ Pre-tip ESTIMATE (separate): BASE 146.2 false minutes / 9.5 players per team ove
 
 ## Snapshot integrity
 
-* games_scored: 1441
-* truth_snapshot_before_as_of: 1441
-* base_and_roster_same_run: 1441
-* margin_base_consistent: 1441
-* roster_records_with_code_sha: 1441
-* truth_evidence_complete: 1441
-* base_committed_before_tip: 1441
+* games_scored: 1459
+* truth_snapshot_before_as_of: 1459
+* base_and_roster_same_run: 1459
+* margin_base_consistent: 1459
+* roster_records_with_code_sha: 1459
+* truth_evidence_complete: 1459
+* base_committed_before_tip: 1459
 * base_commit_unknown: 0
-* roster_committed_before_tip: 1441
+* roster_committed_before_tip: 1459
 * roster_commit_unknown: 0
-* truth_committed_before_tip: 1441
+* truth_committed_before_tip: 1459
 * truth_commit_unknown: 0
